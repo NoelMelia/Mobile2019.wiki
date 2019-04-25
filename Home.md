@@ -24,27 +24,11 @@ Favourites Page
 This will be added some day and the user will have easy access to all there favourite charcters once they have selected them in the description page.
 Search Bar
 This will have a quick and easy access on the homepage for the user to type there character to view quicker.
-
-
-
-
-
-
-
-
-Images
-Home Page & Description Page
-                             
-
-Login Page & Register Page
-                           
+                      
 API
 This was the Trickiest part of the Application because for this API a developer needed 4 things to start retrieving details from the website. A public and private key were given to the developer but also you had to make up a timestamp and a hash key. It is very interesting to know the deails the website has to offer.
  
 
-Some the code that I used is seen below. It describes the call to the main page and the description page 
- 
-As you can see, I made up the timestamp and hash key was an extension import that I needed
 
 
 
