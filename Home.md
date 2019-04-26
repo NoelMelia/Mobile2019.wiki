@@ -1,8 +1,10 @@
 # **Minimum Requirements For Project**
 You determine the form and function of your app. However, the app should meet the following
 minimum requirements:
+
 • The App must run - When the ionic serve command is issued, after cloning and installing
 modules I expect the app to open in the browser.
+
 • The App should use:
 1. The built-in Data Binding properties – e.g. interpolation, two-way data binding.
 2. A NavController - At some point your app must navigate between views.
