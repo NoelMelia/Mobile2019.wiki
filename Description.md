@@ -46,5 +46,5 @@ There a  Side-menu in the Top left corner that navigates to each of the main pag
 
 ## **References**
 
-`https://ionicframework.com/docs`
+[Ionic Home Page](https://ionicframework.com/docs)
 
